@@ -61,7 +61,7 @@ local SettingsSection = BackstabTab:Section({
 ----------------------------------------------------------------
 -- CONFIG 
 ----------------------------------------------------------------
-local DEFAULT_PROXIMITY   = 8
+local DEFAULT_PROXIMITY   = 6
 local DEFAULT_DURATION    = 0.7
 local BEHIND_DISTANCE     = 3.5
 local CHECK_INTERVAL      = 0.03
